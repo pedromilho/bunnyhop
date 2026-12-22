@@ -1,6 +1,6 @@
 # BunnyHop
 
-Adds Source-style air strafing and bhopping.
+Adds Source-style air strafing and bhopping. It's not 1:1, but it's fun.
 
 Open `/bhop` or `/bunnyhop` to enable the plugin, Air Strafe, and the speedometer.
 
