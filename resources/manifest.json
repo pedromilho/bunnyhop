@@ -1,0 +1,10 @@
+{
+  "Group": "Pedro",
+  "Name": "BunnyHop",
+  "Version": "1.0.0",
+  "Description": "Open BunnyHop settings with /bhop or /bunnyhop.",
+  "Main": "br.pedro.bhop.BunnyHop",
+  "ServerVersion": "=0.8.3",
+  "IncludesAssetPack": true,
+  "DisabledByDefault": true
+}

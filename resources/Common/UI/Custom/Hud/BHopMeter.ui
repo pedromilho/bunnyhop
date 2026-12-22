@@ -1,0 +1,16 @@
+Group #BHopRoot {
+  LayoutMode: CenterMiddle;
+  Group {
+    Anchor: (Width: 200, Height: 132);
+    Label #BHopShadow {
+      Anchor: (Bottom: 0, Height: 36, Left: 2, Right: 0);
+      Style: (FontSize: 24, RenderBold: true, Alignment: Center, TextColor: #08101a(0.85));
+      Text: "0 u/s";
+    }
+    Label #BHopSpeed {
+      Anchor: (Bottom: 2, Height: 36, Left: 0, Right: 0);
+      Style: (FontSize: 24, RenderBold: true, Alignment: Center, TextColor: #ff5656);
+      Text: "0 u/s";
+    }
+  }
+}
